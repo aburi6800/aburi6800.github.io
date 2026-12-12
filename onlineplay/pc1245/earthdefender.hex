@@ -1,0 +1,60 @@
+; C500〜C576
+C500 03 C5       ; LIB C5
+C502 02 40       ; LIA 40
+C504 F1 F1       ; CAL 11F1
+C506 10 C5 3B    ; LIDP C53B
+C509 57          ; LDD
+C50A 67 00       ; CPIA 00
+C50C 38 0B       ; JRZ C518
+C50E 88          ; LP 08
+C50F DB          ; EXAM
+C510 04          ; IX
+C511 04          ; IX
+C512 04          ; IX
+C513 04          ; IX
+C514 04          ; IX
+C515 49          ; DECK
+C516 29 07       ; JRNZ C510
+C518 03 F8       ; LIB F8
+C51A 02 00       ; LIA 00
+C51C F1 F5       ; CAL 11F5
+C51E 10 C5 3A    ; LIDP C53A
+C521 57          ; LDD
+C522 67 00       ; CPIA 00
+C524 38 0B       ; JRZ C530
+C526 88          ; LP 08
+C527 DB          ; EXAM
+C528 06          ; IY
+C529 06          ; IY
+C52A 06          ; IY
+C52B 06          ; IY
+C52C 06          ; IY
+C52D 49          ; DECK
+C52E 29 07       ; JRNZ C528
+C530 02 04       ; LIA 04
+C532 34          ; PUSH
+C533 24          ; IXL
+C534 26          ; IYS
+C535 2F 03       ; LOOP C533
+C537 37          ; RTN
+C538 00 00 00 00 ; DB 00 00 00 00
+C53C 00 00 00 00 ; DB 00 00 00 00
+C540 00 00 00 00 ; DB 00 00 00 00
+C544 00          ; DB 00
+C545 1C 2A 36 26 ; DB 1C 2A 36 26
+C549 1C 08 14 1C ; DB 1C 08 14 1C
+C54D 3E          ; DB 3E '>'
+C54E 6B 6B 3E    ; DB 6B 6B 3E 'kk>'
+C551 1C 14 08 3E ; DB 1C 14 08 3E
+C555 41 1C 3E    ; DB 41 1C 3E
+C558 6B 6B 3E    ; DB 6B 6B 3E 'kk>'
+C55B 1C 41 3E    ; DB 1C 41 3E
+C55E 6B 1C 36    ; DB 6B 1C 36
+C561 1C          ; SRW
+C562 6B 18       ; TEST 18
+C564 2C 3A       ; JR C59F
+C566 3E          ; DB 3E '>'
+C567 1C 4A 14 3A ; DB 1C 4A 14 3A
+C56B 1C 29 08 08 ; DB 1C 29 08 08
+C56F 08 08 08 11 ; DB 08 08 08 11
+C573 4C 0C 10 25 ; DB 4C 0C 10 25
