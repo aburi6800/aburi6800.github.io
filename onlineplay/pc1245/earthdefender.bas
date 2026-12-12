@@ -1,4 +1,4 @@
-# bin: earthdefender.bin &C500
+# bin: https://aburi6800.github.io/onlineplay/pc1245/earthdefender.bin &C500
 10 "A" CLEAR: RANDOM: W=&C53B, X=&C53A, Y=&C500, A=5, B=6: WAIT 200: PRINT "*EARTH DEFENDER*": GOSUB "B": GOTO 100
 20 "B" WAIT 0: PRINT "            ";STR$ D;"%": POKE X,6: POKE W,1: CALL Y
 30 POKE X,5+2V: POKE W,2+V+2U: CALL Y: POKE W,6: IF M>0 POKE X,M: CALL Y
